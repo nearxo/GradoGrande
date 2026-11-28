@@ -1,0 +1,591 @@
+{
+  "metadata": {
+    "generated_at": "2026-11-20T22:19:32.589890+00:00",
+    "model": "qwen3.5:4b"
+  },
+  "tables": {
+    "paises": [
+      {
+        "id": 1,
+        "nombre": "Colombia",
+        "codigo_iso": "COL"
+      },
+      {
+        "id": 2,
+        "nombre": "México",
+        "codigo_iso": "MEX"
+      },
+      {
+        "id": 3,
+        "nombre": "Chile",
+        "codigo_iso": "CHL"
+      },
+      {
+        "id": 4,
+        "nombre": "Perú",
+        "codigo_iso": "PER"
+      },
+      {
+        "id": 5,
+        "nombre": "España",
+        "codigo_iso": "ESP"
+      }
+    ],
+    "monedas": [
+      {
+        "id": 1,
+        "pais_id": 1,
+        "nombre_moneda": "Peso colombiano",
+        "simbolo": "$",
+        "tasa_cambio_usd": 4350.0
+      },
+      {
+        "id": 2,
+        "pais_id": 2,
+        "nombre_moneda": "Peso mexicano",
+        "simbolo": "$",
+        "tasa_cambio_usd": 20.3
+      },
+      {
+        "id": 3,
+        "pais_id": 3,
+        "nombre_moneda": "Peso chileno",
+        "simbolo": "$",
+        "tasa_cambio_usd": 970.0
+      },
+      {
+        "id": 4,
+        "pais_id": 4,
+        "nombre_moneda": "Sol",
+        "simbolo": "S/",
+        "tasa_cambio_usd": 3.75
+      },
+      {
+        "id": 5,
+        "pais_id": 5,
+        "nombre_moneda": "Euro",
+        "simbolo": "€",
+        "tasa_cambio_usd": 0.92
+      }
+    ],
+    "productos": [
+      {
+        "id": 1,
+        "nombre": "Teclado Mecánico RGB Pro",
+        "precio": 129.99,
+        "cantidad_producida": 350,
+        "coste": 45.5,
+        "utilidad": 84.49
+      },
+      {
+        "id": 2,
+        "nombre": "Mouse Inalámbrico Ergonómico V2",
+        "precio": 59.99,
+        "cantidad_producida": 820,
+        "coste": 18.75,
+        "utilidad": 41.24
+      },
+      {
+        "id": 3,
+        "nombre": "Monitor 27",
+        "precio": 349.99,
+        "cantidad_producida": 150,
+        "coste": 180.0,
+        "utilidad": 169.99
+      },
+      {
+        "id": 4,
+        "nombre": "Silla de Oficina Ajustable Executive",
+        "precio": 299.99,
+        "cantidad_producida": 400,
+        "coste": 110.0,
+        "utilidad": 189.99
+      },
+      {
+        "id": 5,
+        "nombre": "Cámara Web HD con Micrófono",
+        "precio": 69.99,
+        "cantidad_producida": 1100,
+        "coste": 22.3,
+        "utilidad": 47.69
+      },
+      {
+        "id": 6,
+        "nombre": "Webcam Profesional Studio 4K",
+        "precio": 189.99,
+        "cantidad_producida": 200,
+        "coste": 65.0,
+        "utilidad": 124.99
+      },
+      {
+        "id": 7,
+        "nombre": "Laptop Ultrabook Business 14",
+        "precio": 899.99,
+        "cantidad_producida": 120,
+        "coste": 550.0,
+        "utilidad": 349.99
+      },
+      {
+        "id": 8,
+        "nombre": "Auriculares Bluetooth Cancelación de Ruido",
+        "precio": 149.99,
+        "cantidad_producida": 650,
+        "coste": 55.8,
+        "utilidad": 94.19
+      }
+    ],
+    "puntos_de_venta": [
+      {
+        "id": 1,
+        "pais_id": 1,
+        "nombre_local": "Farmacia Vitalidad Medellín",
+        "localizacion_detallada": "Medellín, Belén - Calle 50 #12-30"
+      },
+      {
+        "id": 2,
+        "pais_id": 1,
+        "nombre_local": "Supermercado Atlántico Barranquilla",
+        "localizacion_detallada": "Barranquilla, El Berrueco - Carrera 7 #6-28"
+      },
+      {
+        "id": 3,
+        "pais_id": 2,
+        "nombre_local": "Supermercados El Sol",
+        "localizacion_detallada": "Ciudad de México, Colonia Roma Norte, Calle 45 Oriente #120 entre Av. Juárez y Av. Álvaro Obregón"
+      },
+      {
+        "id": 4,
+        "pais_id": 2,
+        "nombre_local": "Farmacias Guadalajara",
+        "localizacion_detallada": "Monterrey, Nuevo León, Zona Industrial Sur, Carretera al Centro KM 8.5, Local B"
+      },
+      {
+        "id": 5,
+        "pais_id": 3,
+        "nombre_local": "Cemipol S.A.",
+        "localizacion_detallada": "Ciudad de Santiago, Barrio Providencia, Av. Vicuña Mackenna 2345"
+      },
+      {
+        "id": 6,
+        "pais_id": 3,
+        "nombre_local": "Supermercados El Sol Ltda.",
+        "localizacion_detallada": "Región Metropolitana, Comuna Las Condes, Calle Nariño 1890"
+      },
+      {
+        "id": 7,
+        "pais_id": 4,
+        "nombre_local": "Supermercado El Comercio Central",
+        "localizacion_detallada": "Ciudad: Lima; Zona/Barrio: Miraflores; Dirección: Av. Javier Prado Este 3200, Edificio Horizonte, Piso A"
+      },
+      {
+        "id": 8,
+        "pais_id": 4,
+        "nombre_local": "Farmacia San José Perú",
+        "localizacion_detallada": "Ciudad: Arequipa; Zona/Barrio: Jeracas; Dirección: Calle Los Próceres 145, cerca del Parque de la Universidad CEU"
+      },
+      {
+        "id": 9,
+        "pais_id": 5,
+        "nombre_local": "Farmacia Central Madrid",
+        "localizacion_detallada": "Calle de Alcalá, 142, Centro, 28016 Madrid"
+      },
+      {
+        "id": 10,
+        "pais_id": 5,
+        "nombre_local": "Supermercado El Corte Inglés Barcelona",
+        "localizacion_detallada": "Passeig de Gràcia, 78, Eixample, 08008 Barcelona"
+      }
+    ],
+    "inventario_puntos_de_venta": [
+      {
+        "id": 1,
+        "punto_venta_id": 1,
+        "producto_id": 6,
+        "stock_actual": 11
+      },
+      {
+        "id": 2,
+        "punto_venta_id": 1,
+        "producto_id": 1,
+        "stock_actual": 34
+      },
+      {
+        "id": 3,
+        "punto_venta_id": 1,
+        "producto_id": 3,
+        "stock_actual": 9
+      },
+      {
+        "id": 4,
+        "punto_venta_id": 1,
+        "producto_id": 7,
+        "stock_actual": 2
+      },
+      {
+        "id": 5,
+        "punto_venta_id": 1,
+        "producto_id": 5,
+        "stock_actual": 66
+      },
+      {
+        "id": 6,
+        "punto_venta_id": 1,
+        "producto_id": 8,
+        "stock_actual": 49
+      },
+      {
+        "id": 7,
+        "punto_venta_id": 1,
+        "producto_id": 2,
+        "stock_actual": 17
+      },
+      {
+        "id": 8,
+        "punto_venta_id": 1,
+        "producto_id": 4,
+        "stock_actual": 23
+      },
+      {
+        "id": 9,
+        "punto_venta_id": 2,
+        "producto_id": 7,
+        "stock_actual": 4
+      },
+      {
+        "id": 10,
+        "punto_venta_id": 2,
+        "producto_id": 1,
+        "stock_actual": 21
+      },
+      {
+        "id": 11,
+        "punto_venta_id": 2,
+        "producto_id": 4,
+        "stock_actual": 9
+      },
+      {
+        "id": 12,
+        "punto_venta_id": 2,
+        "producto_id": 8,
+        "stock_actual": 41
+      },
+      {
+        "id": 13,
+        "punto_venta_id": 2,
+        "producto_id": 5,
+        "stock_actual": 29
+      },
+      {
+        "id": 14,
+        "punto_venta_id": 3,
+        "producto_id": 6,
+        "stock_actual": 12
+      },
+      {
+        "id": 15,
+        "punto_venta_id": 3,
+        "producto_id": 4,
+        "stock_actual": 28
+      },
+      {
+        "id": 16,
+        "punto_venta_id": 3,
+        "producto_id": 7,
+        "stock_actual": 5
+      },
+      {
+        "id": 17,
+        "punto_venta_id": 3,
+        "producto_id": 8,
+        "stock_actual": 11
+      },
+      {
+        "id": 18,
+        "punto_venta_id": 3,
+        "producto_id": 2,
+        "stock_actual": 62
+      },
+      {
+        "id": 19,
+        "punto_venta_id": 4,
+        "producto_id": 7,
+        "stock_actual": 5
+      },
+      {
+        "id": 20,
+        "punto_venta_id": 4,
+        "producto_id": 3,
+        "stock_actual": 3
+      },
+      {
+        "id": 21,
+        "punto_venta_id": 4,
+        "producto_id": 2,
+        "stock_actual": 68
+      },
+      {
+        "id": 22,
+        "punto_venta_id": 4,
+        "producto_id": 6,
+        "stock_actual": 2
+      },
+      {
+        "id": 23,
+        "punto_venta_id": 4,
+        "producto_id": 1,
+        "stock_actual": 21
+      },
+      {
+        "id": 24,
+        "punto_venta_id": 4,
+        "producto_id": 5,
+        "stock_actual": 96
+      },
+      {
+        "id": 25,
+        "punto_venta_id": 4,
+        "producto_id": 4,
+        "stock_actual": 22
+      },
+      {
+        "id": 26,
+        "punto_venta_id": 4,
+        "producto_id": 8,
+        "stock_actual": 44
+      },
+      {
+        "id": 27,
+        "punto_venta_id": 5,
+        "producto_id": 5,
+        "stock_actual": 29
+      },
+      {
+        "id": 28,
+        "punto_venta_id": 5,
+        "producto_id": 7,
+        "stock_actual": 12
+      },
+      {
+        "id": 29,
+        "punto_venta_id": 5,
+        "producto_id": 8,
+        "stock_actual": 19
+      },
+      {
+        "id": 30,
+        "punto_venta_id": 5,
+        "producto_id": 2,
+        "stock_actual": 6
+      },
+      {
+        "id": 31,
+        "punto_venta_id": 5,
+        "producto_id": 4,
+        "stock_actual": 28
+      },
+      {
+        "id": 32,
+        "punto_venta_id": 5,
+        "producto_id": 6,
+        "stock_actual": 3
+      },
+      {
+        "id": 33,
+        "punto_venta_id": 5,
+        "producto_id": 3,
+        "stock_actual": 14
+      },
+      {
+        "id": 34,
+        "punto_venta_id": 6,
+        "producto_id": 4,
+        "stock_actual": 40
+      },
+      {
+        "id": 35,
+        "punto_venta_id": 6,
+        "producto_id": 8,
+        "stock_actual": 2
+      },
+      {
+        "id": 36,
+        "punto_venta_id": 6,
+        "producto_id": 3,
+        "stock_actual": 14
+      },
+      {
+        "id": 37,
+        "punto_venta_id": 6,
+        "producto_id": 1,
+        "stock_actual": 4
+      },
+      {
+        "id": 38,
+        "punto_venta_id": 6,
+        "producto_id": 2,
+        "stock_actual": 55
+      },
+      {
+        "id": 39,
+        "punto_venta_id": 6,
+        "producto_id": 5,
+        "stock_actual": 103
+      },
+      {
+        "id": 40,
+        "punto_venta_id": 7,
+        "producto_id": 8,
+        "stock_actual": 18
+      },
+      {
+        "id": 41,
+        "punto_venta_id": 7,
+        "producto_id": 5,
+        "stock_actual": 16
+      },
+      {
+        "id": 42,
+        "punto_venta_id": 7,
+        "producto_id": 3,
+        "stock_actual": 7
+      },
+      {
+        "id": 43,
+        "punto_venta_id": 7,
+        "producto_id": 2,
+        "stock_actual": 60
+      },
+      {
+        "id": 44,
+        "punto_venta_id": 7,
+        "producto_id": 1,
+        "stock_actual": 32
+      },
+      {
+        "id": 45,
+        "punto_venta_id": 8,
+        "producto_id": 7,
+        "stock_actual": 9
+      },
+      {
+        "id": 46,
+        "punto_venta_id": 8,
+        "producto_id": 8,
+        "stock_actual": 62
+      },
+      {
+        "id": 47,
+        "punto_venta_id": 8,
+        "producto_id": 2,
+        "stock_actual": 32
+      },
+      {
+        "id": 48,
+        "punto_venta_id": 8,
+        "producto_id": 6,
+        "stock_actual": 8
+      },
+      {
+        "id": 49,
+        "punto_venta_id": 8,
+        "producto_id": 3,
+        "stock_actual": 12
+      },
+      {
+        "id": 50,
+        "punto_venta_id": 8,
+        "producto_id": 5,
+        "stock_actual": 83
+      },
+      {
+        "id": 51,
+        "punto_venta_id": 8,
+        "producto_id": 1,
+        "stock_actual": 20
+      },
+      {
+        "id": 52,
+        "punto_venta_id": 9,
+        "producto_id": 8,
+        "stock_actual": 34
+      },
+      {
+        "id": 53,
+        "punto_venta_id": 9,
+        "producto_id": 4,
+        "stock_actual": 30
+      },
+      {
+        "id": 54,
+        "punto_venta_id": 9,
+        "producto_id": 7,
+        "stock_actual": 10
+      },
+      {
+        "id": 55,
+        "punto_venta_id": 9,
+        "producto_id": 1,
+        "stock_actual": 15
+      },
+      {
+        "id": 56,
+        "punto_venta_id": 9,
+        "producto_id": 5,
+        "stock_actual": 66
+      },
+      {
+        "id": 57,
+        "punto_venta_id": 9,
+        "producto_id": 6,
+        "stock_actual": 14
+      },
+      {
+        "id": 58,
+        "punto_venta_id": 10,
+        "producto_id": 1,
+        "stock_actual": 34
+      },
+      {
+        "id": 59,
+        "punto_venta_id": 10,
+        "producto_id": 7,
+        "stock_actual": 8
+      },
+      {
+        "id": 60,
+        "punto_venta_id": 10,
+        "producto_id": 4,
+        "stock_actual": 31
+      },
+      {
+        "id": 61,
+        "punto_venta_id": 10,
+        "producto_id": 2,
+        "stock_actual": 23
+      }
+    ],
+    "saved_charts": [
+      {
+        "id": "analitica_utilidad_por_pais_357",
+        "name": "Utilidad Neta por País",
+        "config": "{\"type\": \"bar\", \"xAxis\": \"pais\", \"yAxis\": \"utilidad_neta\", \"agg\": \"sum\"}",
+        "created_at": "2026-11-18T22:19:32.589813+00:00",
+        "updated_at": "2026-11-20T22:19:32.589813+00:00"
+      },
+      {
+        "id": "analitica_precio_vs_coste_536",
+        "name": "Margen de Ganancia (Precio vs. Coste)",
+        "config": "{\"type\": \"line\", \"xAxis\": \"fecha\", \"yAxis\": \"margen_por_producto\", \"agg\": \"avg\"}",
+        "created_at": "2026-11-10T22:19:32.589813+00:00",
+        "updated_at": "2026-11-20T22:19:32.589813+00:00"
+      },
+      {
+        "id": "analitica_stock_punto_venta_578",
+        "name": "Nivel de Inventario por Punto de Venta",
+        "config": "{\"type\": \"pie\", \"xAxis\": \"punto_vente_id\", \"yAxis\": \"cantidad_en_stock\", \"agg\": \"sum\"}",
+        "created_at": "2026-11-09T22:19:32.589813+00:00",
+        "updated_at": "2026-11-20T22:19:32.589813+00:00"
+      }
+    ]
+  }
+}
